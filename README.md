@@ -2,7 +2,7 @@
 
 A complete, private video visit app you can fork and put online in a few minutes. A clinician clicks **Start a visit**, sends the link (copy, share sheet or QR code), and the patient joins from any browser. They don't need an account or an app.
 
-- **Peer-to-peer and end-to-end encrypted.** Video, audio and chat go directly between the two browsers using [HipaaRTC](https://hipaartc.com). Nothing is stored.
+- **Peer-to-peer and encrypted.** Video, audio and chat go directly between the two browsers using [HipaaRTC](https://hipaartc.com). No call content is stored.
 - **No backend to run.** It's a static site, so it deploys free to GitHub Pages, Netlify, Vercel or Replit.
 - **No signup or API key.** It uses the free hosted HipaaRTC service out of the box.
 - **Built for AI coding tools.** `AGENTS.md` tells Claude, Cursor, Copilot, Replit Agent and others how the app works, so you can say "add a waiting room" or "make it match our brand" and it does the right thing.
@@ -50,7 +50,7 @@ Or ask your AI coding tool. Ideas:
 
 ## Privacy and HIPAA
 
-HipaaRTC's free tier is designed so video, audio and chat never reach its servers in readable form: they're end-to-end encrypted and peer-to-peer. It doesn't store anything and keeps only anonymous usage counts. See [hipaartc.com/llms.txt](https://hipaartc.com/llms.txt).
+HipaaRTC is designed so video, audio and chat never reach its servers in readable form: they're encrypted and peer-to-peer. It stores no call content and keeps only anonymous usage counts. **The free service has no BAA (Business Associate Agreement)**, which most healthcare organizations require before real patient visits, so check with your compliance team. See [hipaartc.com/security](https://hipaartc.com/security).
 
 Whether *your* app is HIPAA compliant depends on everything else you add (logins, scheduling, notes, storage) and on your agreements with vendors. This starter doesn't store patient information. If you add features that do, get compliance advice.
 

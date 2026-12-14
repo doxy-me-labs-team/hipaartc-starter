@@ -45,7 +45,7 @@ export default function App() {
         <Home onStart={startVisit} />
       )}
       <footer>
-        End-to-end encrypted video powered by <a href="https://hipaartc.com">HipaaRTC</a>
+        Encrypted peer-to-peer video powered by <a href="https://hipaartc.com">HipaaRTC</a>
       </footer>
     </main>
   );

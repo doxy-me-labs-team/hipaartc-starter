@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Fork-and-deploy telehealth video visit app. Peer-to-peer, end-to-end encrypted video via HipaaRTC. No backend, no signup.",
+  "description": "Fork-and-deploy telehealth video visit app. Peer-to-peer, encrypted video via HipaaRTC. No backend, no signup.",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
