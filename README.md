@@ -50,7 +50,7 @@ Or ask your AI coding tool. Ideas:
 
 ## Privacy and HIPAA
 
-HipaaRTC is designed so video, audio and chat never reach its servers in readable form: they're encrypted and peer-to-peer. It stores no call content and keeps only anonymous usage counts. **The free service has no BAA (Business Associate Agreement)**, which most healthcare organizations require before real patient visits, so check with your compliance team. See [hipaartc.com/security](https://hipaartc.com/security).
+HipaaRTC is designed so video, audio and chat never reach its servers in readable form: they're encrypted and peer-to-peer. It stores no call content and keeps only anonymous usage counts. Peer-to-peer HipaaRTC is designed as a transmission-only conduit under HIPAA, so it doesn't automatically require a BAA ([details](https://hipaartc.com/security#hipaa)).
 
 Whether *your* app is HIPAA compliant depends on everything else you add (logins, scheduling, notes, storage) and on your agreements with vendors. This starter doesn't store patient information. If you add features that do, get compliance advice.
 
