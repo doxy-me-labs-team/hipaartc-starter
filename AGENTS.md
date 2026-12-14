@@ -17,7 +17,7 @@ A static React + Vite + TypeScript telehealth app. Two people (clinician + patie
 - `call.on('state', s)` where s is `joining | waiting | connecting | connected | reconnecting | ended`; also `remote-stream`, `peer-joined`, `peer-left`, `message`, `data`, `screen-share`, `notice` (messages for the developer, e.g. the free relay trial ended), `error` (`err.code` is `room_full`, `relay_unavailable` or `insecure_context`).
 - Peer-to-peer calls are free and unlimited. The relay (TURN) for strict networks is a free trial per website, then needs an account (https://hipaartc.com/signup). The SDK logs `[HipaaRTC]` warnings to the console when that happens.
 - `call.setMicEnabled(b)`, `call.setCameraEnabled(b)`, `call.shareScreen()`, `call.stopScreenShare()`, `call.sendMessage(text)`, `call.sendData(obj)`, `call.leave()`.
-- Rooms hold 2 people. Media and chat are peer-to-peer and end-to-end encrypted.
+- Rooms hold 2 people. Media and chat are peer-to-peer and encrypted (DTLS-SRTP).
 
 ## Rules
 - Keep the `<video>` elements mounted while in a call (hide them, don't unmount them). The SDK attaches streams to them.

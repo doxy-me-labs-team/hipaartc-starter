@@ -44,7 +44,7 @@ Or ask your AI coding tool. Ideas:
 
 ## How it works
 
-- Each visit gets a random 128-bit ID in the URL hash (`/#Jww10MaIZAq6QGXQjOeR7A`). Browsers never send the hash to servers, so the link stays between the two people.
+- Each visit gets a random 128-bit ID in the URL hash (`/#Jww10MaIZAq6QGXQjOeR7A`). Browsers never send the hash part of a URL to web servers, and the SDK sends HipaaRTC only a one-way hash of it, so the link stays between the two people.
 - `hipaartc` (npm) handles everything else: connecting the two browsers, a relay for strict networks like hospital Wi-Fi, reconnecting after network changes, and chat.
 - Visits are for **two people**. A third person opening the link sees "This visit already has two people in it."
 
